@@ -1,0 +1,14 @@
+node_modules/
+dist/
+.env*
+!.env.example
+.data/
+test-results/
+playwright-report/
+*.log
+*.db*
+*.sqlite*
+coverage/
+*.tsbuildinfo
+
+Stillworld.html

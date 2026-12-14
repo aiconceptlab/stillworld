@@ -1,0 +1,92 @@
+{
+  "fantasy0": {
+    "id": "img-a82b844ac0d352da0a44",
+    "hash": "a82b844ac0d352da0a4439a38d80cbbb3f199c396cc5b9cfc929d0f3289e03a5",
+    "width": 1672,
+    "height": 941,
+    "model": "OpenAI ImageGen · prepared illustration",
+    "references": [],
+    "prompt": "Epic fantasy in the mountains of Veyr, carved dark weathered basalt with intricate golden eight-point sun motifs, vivid painterly high-end fantasy landscape, jewel-toned turquoise and ultramarine blue shadows punctuated by small brilliant warm gold lights and warm rim light, glowing dust. Last light of day. Inside an ancient warden's round stone study: on the LEFT in foreground a heavy wooden writing desk topped with a prominent OPEN CREAM BOOK with red ribbon and warm candle. A single prominent closed DRAWER with brass pull on the front of that desk. A large ARCHED WINDOW in the middle frames a huge luminous pale aquamarine moon, valley and layers of blue craggy spires and a distant watchtower. On a column just right of center a distinctive rich burgundy hanging BANNER with embroidered gold sun emblem. On the FAR RIGHT an open stone arch DOORWAY with visible stairs leading down into warm candlelight. A midnight sapphire and amber atmosphere, ivy, curved bookshelves and scattered papers.",
+    "uri": "./art/fantasy0.webp"
+  },
+  "fantasy1": {
+    "id": "img-7cbdd95fe6ce05b95f58",
+    "hash": "7cbdd95fe6ce05b95f582c8391051703d769e7fe43e7a51fd2ef0fae106fb7a0",
+    "width": 1672,
+    "height": 941,
+    "model": "OpenAI ImageGen · prepared illustration",
+    "references": [],
+    "prompt": "Epic fantasy in the mountains of Veyr, carved dark weathered basalt with intricate golden eight-point sun motifs, vivid painterly high-end fantasy landscape, jewel-toned turquoise and ultramarine blue shadows punctuated by small brilliant warm gold lights and warm rim light, glowing dust. Last light of day. A ruined subterranean cathedral, ribbed stone arches, pool of blue reflections. Left edge large shadowed but torchlit ARCHED PASSAGE with steps heading back up. Center-left foreground FREESTANDING STONE TABLET with luminous golden abstract carved markings on a slanted face. Dominating dead center a imposing CLOSED gate of dark intricate GOLDEN METAL lattice with a central round sun seal. Beyond the lattice through gaps a glow. To the RIGHT of the gate a DISTINCT stone sacrificial ALTAR with a luminous amber gem glowing in a metal reliquary, this raised altar must be entirely separate and visible at right foreground. FAR RIGHT a blue lit outdoor stone stairway up to open sky. Golden shafts of light from cracks in roof.",
+    "uri": "./art/fantasy1.webp"
+  },
+  "fantasy2": {
+    "id": "img-d2e7bdb1ea64f2f369dc",
+    "hash": "d2e7bdb1ea64f2f369dc5802c12bec988b2b19c86fa1fb7f7a8b588347b9f060",
+    "width": 1672,
+    "height": 941,
+    "model": "OpenAI ImageGen · prepared illustration",
+    "references": [],
+    "prompt": "Epic fantasy in the mountains of Veyr, carved dark weathered basalt with intricate golden eight-point sun motifs, vivid painterly high-end fantasy landscape, jewel-toned turquoise and ultramarine blue shadows punctuated by small brilliant warm gold lights and warm rim light, glowing dust. Last light of day. A windswept summit platform high over a deep blue valley with layers of spires, mist and luminous rushing clouds, immense moon above. LEFT visible stone stairs with two warm lanterns DESCENDING into a dark arch. Foreground CENTER LEFT a huge round mechanical BRASS COMPASS dial with golden needle on a sloping pedestal, dial clearly visible to viewer. RIGHT a gigantic ornate dark bronze unlit empty beacon bowl BRAZIER with gold sun ornament on a stone column. Far RIGHT a large tall ceremonial crimson FLAG snapping in wind. Brilliant orange sunrise far on the horizon. Epic and emotional.",
+    "uri": "./art/fantasy2.webp"
+  },
+  "horror0": {
+    "id": "img-5f3a2f755224f526a8b1",
+    "hash": "5f3a2f755224f526a8b17ffa4ee0ceb09529a41b944609277ae3d5d192ebf5e4",
+    "width": 1672,
+    "height": 941,
+    "model": "OpenAI ImageGen · prepared illustration",
+    "references": [],
+    "prompt": "Eerie rainy 1940s seaside hotel on remote cliff. Premium gothic mystery realism, desaturated sea green and charcoal shadows with warm orange tungsten highlights, meticulous hand-painted textures, melancholic. No monsters or gore. Reception of an abandoned inn in a storm. On left wall one distinct old ornate ROUND CLOCK. Across center a beautifully carved dark mahogany reception desk, a large open ivory GUEST LEDGER close to viewer on desk left, on right end of desk a clearly visible big shiny brass SERVICE BELL with warm lamp. Behind desk a wall of key cubbies. Far right an open arch leading to downward cellar STAIRS, green light below. Rain slashing against tall bay windows framing a distant lighthouse. A single vivid scarlet scarf hangs from an empty chair.",
+    "uri": "./art/horror0.webp"
+  },
+  "horror1": {
+    "id": "img-27ea1799040878292fe9",
+    "hash": "27ea1799040878292fe9c95a1b96f8e6f003159461497ae84de89a104d8b7dc0",
+    "width": 1672,
+    "height": 941,
+    "model": "OpenAI ImageGen · prepared illustration",
+    "references": [],
+    "prompt": "Eerie rainy 1940s seaside hotel on remote cliff. Premium gothic mystery realism, desaturated sea green and charcoal shadows with warm orange tungsten highlights, meticulous hand-painted textures, melancholic. No monsters or gore. Stone cellar full of water reflections. LEFT stone stairway UP with lamp. Center left a large CLOSED METAL STORAGE LOCKER with faded scarlet painted top and brass keyhole. CENTER RIGHT a worktable holding one prominent glowing green glass FISHING FLOAT in a rope net and a small lit storm lantern. Behind it a large weathered nautical CHART with coastline and pins mounted on the wall. RIGHT side an open wooden DOOR to a brightly moonlit radio room with view of ocean. Dripping water, soft mist, dramatic deep perspective.",
+    "uri": "./art/horror1.webp"
+  },
+  "horror2": {
+    "id": "img-99bf54c96a2df0e09418",
+    "hash": "99bf54c96a2df0e09418d67b5830b0ca9bb100f483dc3d1e50a4cdd1bb4d48ac",
+    "width": 1672,
+    "height": 941,
+    "model": "OpenAI ImageGen · prepared illustration",
+    "references": [],
+    "prompt": "Eerie rainy 1940s seaside hotel on remote cliff. Premium gothic mystery realism, desaturated sea green and charcoal shadows with warm orange tungsten highlights, meticulous hand-painted textures, melancholic. No monsters or gore. Storm-watch wireless cabin at top of the cliff with rain on panoramic windows overlooking black sea, bright distant lighthouse. LEFT lamp-lit open DOOR leading back into the cellar. Foreground desk CENTER LEFT a huge antique wooden RADIO receiver with luminous amber tuning dial, meter needle and knobs facing the camera, distinct and detailed. CENTER RIGHT a separate bulky reel to reel TAPE RECORDER, two big silver reels. Far right a bright red rotary TELEPHONE. The distant lighthouse in the centre has a dramatic beam in the fog. Copper fittings, scarlet scarf on chair.",
+    "uri": "./art/horror2.webp"
+  },
+  "comedy0": {
+    "id": "img-875cea7d249c15d6b391",
+    "hash": "875cea7d249c15d6b3911a5803985bb0480d91ef26e4aead88505dea9572ded6",
+    "width": 1672,
+    "height": 941,
+    "model": "OpenAI ImageGen · prepared illustration",
+    "references": [],
+    "prompt": "A ridiculous sunlit baroque royal palace inhabited by ducks. Whimsical, cheerful and funny storybook illustration, richly painted animated feature style with exaggerated perspective, buttery golden light, coral banners and teal tiles, brilliant use of shape, glimmering motes and painted details. The royal kitchen with lofty palace windows. On the LEFT a big parchment RECIPE on a slanted wooden stand illustrated with one spoon and a bowl. CENTER a ridiculous gigantic steaming copper SOUP POT on a stove, behind hangs a rack of ladles. On the RIGHT foreground a very large elaborate pink frosted tiered CAKE topped with a tiny gold duck. At far right a clearly visible open arched DOORWAY to a teal tiled pantry. A PLUMP WHITE DUCK with a tiny chef hat standing on the floor at left looks furious. ",
+    "uri": "./art/comedy0.webp"
+  },
+  "comedy1": {
+    "id": "img-75f02d5e7d12017ef2f9",
+    "hash": "75f02d5e7d12017ef2f96b5ceb7623fa17f5ed82f4a39aae1844991521fa17ef",
+    "width": 1672,
+    "height": 941,
+    "model": "OpenAI ImageGen · prepared illustration",
+    "references": [],
+    "prompt": "A ridiculous sunlit baroque royal palace inhabited by ducks. Whimsical, cheerful and funny storybook illustration, richly painted animated feature style with exaggerated perspective, buttery golden light, coral banners and teal tiles, brilliant use of shape, glimmering motes and painted details. Palace treasury of tableware with towering gilded plate racks. On the LEFT a sunlit arch back to the kitchen. CENTER an extremely prominent ornate CLOSED teal display CABINET with gold duck emblem on solid doors. Just right of it a large comically regal framed PORTRAIT OF A DUCK wearing pearls with a soup spoon as sceptre. Below the portrait on a table a red velvet cushion holding a golden CROWN. Far RIGHT wide open GILDED DOUBLE DOORS into a sunlit banquet hall.",
+    "uri": "./art/comedy1.webp"
+  },
+  "comedy2": {
+    "id": "img-1052643cd9bfadff97e8",
+    "hash": "1052643cd9bfadff97e808aafb73e7457766988515560347fa3e4d15095d1a50",
+    "width": 1672,
+    "height": 941,
+    "model": "OpenAI ImageGen · prepared illustration",
+    "references": [],
+    "prompt": "A ridiculous sunlit baroque royal palace inhabited by ducks. Whimsical, cheerful and funny storybook illustration, richly painted animated feature style with exaggerated perspective, buttery golden light, coral banners and teal tiles, brilliant use of shape, glimmering motes and painted details. A sumptuous palace banquet. On LEFT open arched doorway back to the treasury. In the center behind a very long table an adorable large WHITE DUCK KING sitting upright on a velvet throne wearing a tiny sparkling crown. On table to his left a massive golden DINNER GONG with red ribbons. To his RIGHT prominent foreground a huge ornate GOLD SOUP TUREEN brimming with pea green soup. At far RIGHT a towering stack of precariously balanced white PLATES. Sunbeams light the feast, duck themed banners and chandeliers.",
+    "uri": "./art/comedy2.webp"
+  }
+}
